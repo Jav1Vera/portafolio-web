@@ -27,6 +27,7 @@ function App() {
       <ThemeProvider>
       <Header />
       <NavigationVertical
+        scrollToInicio={scrollToInicio}
         scrollToAbout={scrollToAbout}
         scrollToWork={scrollToWork}
         scrollToContact={scrollToContact}
