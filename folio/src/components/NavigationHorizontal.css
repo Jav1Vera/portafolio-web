@@ -1,0 +1,30 @@
+.navigation-horizontal {
+  display: none;
+}
+@media (max-width: 799px){
+  .navigation-horizontal {
+    display: flex;
+    width: 100vw;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    background: #1d180f;
+    padding: 10px 3vw;
+    z-index: 90;
+    gap: 25px;
+    justify-content: center;
+  }
+  .navigation-horizontal .nav-item {
+    color: #ffffff;
+    background: none;
+    padding: 5px;
+    font-size: 1.07em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: color 0.13s;
+  }
+  .navigation-horizontal .nav-item:hover {
+    color: #ffd700;
+  }
+}

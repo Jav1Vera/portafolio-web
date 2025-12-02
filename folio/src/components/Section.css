@@ -1,0 +1,208 @@
+.section {
+  width: 100vw;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #282206;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+.section-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 180px;
+  margin-left: 70px;
+  color: #fff;
+}
+
+/* ABOUT y WORK: imagen y texto alineados con margen izquierdo y espacio intermedio */
+.section-about,
+.section-work {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 54px;               /* espacio entre imagen y texto */
+  padding-top: 140px;
+  margin-right: 0;
+}
+
+/* Imagenes */
+.section-about .about-img,
+.section-work .work-img,
+.work-principal-img {
+  width: 220px;
+  height: 170px;
+  border-radius: 14px;
+  object-fit: cover;
+  margin-right: 0;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+.work-principal-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 20px;
+  height: 220px;
+  background: #211d15;
+  box-shadow: 0 0 24px #554e076c;
+}
+
+.about-info,
+.work-info,
+.work-principal-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: #fff;
+}
+
+/* WORK Sección detalles */
+.section-work {
+  padding: 120px 0 0 0;
+}
+.work-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 60px;
+  margin-right: 60px;
+  margin-bottom: 16px;
+}
+.work-categorias {
+  display: flex;
+  gap: 12px;
+}
+.work-categoria-btn {
+  padding: 8px 18px;
+  background: #29240b;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.14s;
+  font-size: 1.04em;
+}
+.work-categoria-btn.activo, .work-categoria-btn:hover {
+  background: #b4a017;
+  color: #181120;
+}
+.work-main {
+  margin-left: 60px;
+  margin-right: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.work-principal {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 44px;
+  background: #1c1b07f0;
+  border-radius: 24px;
+  padding: 18px 40px;
+  z-index: 1;
+  box-shadow: 0 3px 36px #2d290637;
+}
+.work-lista {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.work-thumb {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 0 7px #0003;
+  border: 2px solid #333;
+  cursor: pointer;
+  transition: border 0.17s, filter 0.17s;
+  filter: grayscale(0.4) brightness(0.92);
+}
+.work-thumb.seleccionado, .work-thumb:hover {
+  border: 2.5px solid #b8a530;
+  filter: grayscale(0) brightness(1.08);
+}
+
+/* Responsive para movil */
+@media (max-width: 900px) {
+  .section-about,
+  .section-work {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    padding-top: 60px;
+  }
+  .section-about .about-img,
+  .section-work .work-img,
+  .work-principal-img {
+    width: 90vw;
+    max-width: 320px;
+    margin-right: 0;
+    margin-bottom: 18px;
+    height: auto;
+  }
+  .about-info,
+  .work-info,
+  .work-principal-info {
+    text-align: center;
+    align-items: center;
+  }
+  .work-header,
+  .work-main {
+    margin-left: 14px;
+    margin-right: 14px;
+    padding: 0;
+  }
+  .work-principal {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding: 16px 12px;
+  }
+}
+
+/* Contact section */
+.contact-section {
+  position: relative;
+  min-height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+.contact-img-bg {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 420px;
+  max-width: 60vw;
+  height: auto;
+  z-index: 1;
+  opacity: 0.93;
+  pointer-events: none;
+  user-select: none;
+}
+.contact-content {
+  position: relative;
+  z-index: 2;
+  margin-top: 120px;
+  margin-left: 60px;
+  color: #fff;
+  padding: 60px 0 100px 0;
+  max-width: 800px;
+}
+@media (max-width: 900px) {
+  .contact-img-bg {
+    width: 160px;
+    max-width: 70vw;
+    right: 0;
+    bottom: 0;
+  }
+  .contact-content {
+    margin-left: 18px;
+    margin-top: 54px;
+    padding-bottom: 100px;
+  }
+}

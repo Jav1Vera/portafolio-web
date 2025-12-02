@@ -1,0 +1,29 @@
+.navigation-vertical {
+  position: fixed;
+  top: 120px;
+  right: 0px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.nav-item {
+  writing-mode: vertical-lr;
+  background: #241f19;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 6px 0 0 6px;
+  padding: 13px 8px 11px 8px;
+  font-size: 1em;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: background 0.13s;
+}
+.nav-item:hover {
+  background: #fff;
+  color: #241f19;
+}
+@media (max-width: 799px){
+  .navigation-vertical { display: none; }
+}
